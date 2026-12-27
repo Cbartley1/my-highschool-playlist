@@ -1,5 +1,6 @@
 import express from 'express';
 import path from 'path';
+import playlist from './data';
 
 const app = express();
 

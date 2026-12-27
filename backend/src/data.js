@@ -54,7 +54,7 @@ const playlist = {
         ],
         2010: [],
         2011: []
-
-    }
-       
+    }     
 }
+
+export default playlist;
